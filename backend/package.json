@@ -1,0 +1,22 @@
+{
+  "name": "pakan-marketplace-backend",
+  "version": "1.0.0",
+  "description": "Backend API Marketplace Pakan Ternak Multi-Seller",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.4"
+  }
+}

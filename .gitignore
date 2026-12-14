@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+
+# Vercel local metadata
+.vercel/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# User-uploaded files during testing (keep clean seeded assets only)
+backend/uploads/payments/*
+!backend/uploads/payments/.gitkeep
+backend/uploads/products/products-*
+backend/uploads/qris/qris-1*
